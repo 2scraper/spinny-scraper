@@ -723,9 +723,9 @@ and respect the site's terms.
 
 ### Why does Spinny block headless browsers or datacenter IPs?
 
-In testing it did not block either: headless Chromium was served from a home
-connection and an Amsterdam datacentre exit on 2026-09-11 and from a Hetzner
-server on 2026-12-27. An empty result is more often a listing URL with no
+In testing it did not block either: headless Chromium was served from a
+Hetzner server on 2026-12-27, and Chromium from a home connection and an
+Amsterdam datacentre exit on 2026-09-11. An empty result is more often a listing URL with no
 city in it (exit 4) than a block (exit 3).
 
 ### How do I run the Spinny scraper on a server?
